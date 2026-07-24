@@ -26,7 +26,7 @@ This repository contains an analysis of the current state of Public Electric Veh
 
 ## 📈 Visual Analysis
 
-![EV Charging Infrastructure Infographic](https://github.com/awaliahftr/ev-charging-infrastructure-analysis/blob/26fd393a0610ac4c587ad1096ffa975ff7f0e7a6/Screenshot%20Dashboard%20SPKLU.png)
+![EV Charging Infrastructure Infographic](https://github.com/awaliahftr/ev-charging-infrastructure-analysis/blob/32efe5a9857758b0b20b408d25428b81b9f36ec0/Screenshot%20Dashboard%20SPKLU.png)
 
 The infographic above visualizes:
 - SPKLU distribution map
